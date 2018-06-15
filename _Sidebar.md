@@ -1,0 +1,5 @@
+1. [Capa](https://github.com/tuliopereirab/Implementacao_APA/wiki)
+2. [Lista de Comandos](https://github.com/tuliopereirab/Implementacao_APA/wiki/Lista-de-Comandos)
+3. [Compilação](https://github.com/tuliopereirab/Implementacao_APA/wiki/Compila%C3%A7%C3%A3o)
+4. [Gerador](https://github.com/tuliopereirab/Implementacao_APA/wiki/Gerador)
+5. [Encontrar Solução](https://github.com/tuliopereirab/Implementacao_APA/wiki/Solu%C3%A7%C3%A3o)
